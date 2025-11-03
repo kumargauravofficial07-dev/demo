@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS: External vs Internal vs Inline</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Internal CSS -->
+  <style>
+    body {
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      margin: 40px;
+    }
+
+    h1 {
+      font-size: 2em;
+    }
+
+    .internal {
+      background-color: #fff8e1;
+      padding: 10px;
+      border-left: 4px solid goldenrod;
+      color: yellowgreen;
+    }
+
+    .specificity {
+      background-color: white;
+      background-color: pink;
+      padding: 15px;
+      border: 2px dashed #ccc;
+    }
+
+    .showdown {
+      color: green; /* internal CSS tries to make it green */
+    }
+  </style>
+</head>
+<body>
+
+  <h1>CSS: External vs Internal vs Inline</h1>
+
+  <p>Open DevTools and inspect each box to see where the styles come from.</p>
+
+  <h2>External CSS</h2>
+  <p class="external">Styled by <b>external</b> CSS from <code>styles.css</code>.</p>
+
+  <h2>Internal CSS</h2>
+  <p class="internal">Styled by <b>internal</b> CSS in the <code>&lt;style&gt;</code> tag of this page.</p>
+
+  <h2>Inline CSS</h2>
+  <p style="background-color: #e8f5e9; padding: 10px; border-left: 5px solid green; color: green;">
+    Styled by <b>inline</b> CSS via the <code>style=""</code> attribute on this element.
+  </p>
+
+  <h2>Specificity Showdown (Who wins?)</h2>
+  <div class="specificity">
+    <p>The same element is targeted by external, internal, and inline rules:</p>
+    <ul>
+      <li>External sets it to <b>blue</b></li>
+      <li>Internal tries to make it <b>green</b></li>
+      <li>Inline forces it to <b>red</b></li>
+    </ul>
+
+   
+
+
+
